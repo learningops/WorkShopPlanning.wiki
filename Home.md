@@ -27,3 +27,6 @@
 7. Promotion
 8. Support for Telephonic and Email queries
 
+### References:
+* https://www.townscript.com/e/the-best-jmeter-training-100-practical-free-online-demo-110212?prS=search&seS=topicpage
+* https://www.townscript.com/e/performance-testing-jmeter-workshop-pune?prS=search&seS=topicpage
